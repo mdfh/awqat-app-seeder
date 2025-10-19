@@ -1,0 +1,1851 @@
+[
+  {
+    "day_id": "sat",
+    "hour": 1,
+    "planet_id": "saturn",
+    "rating": "good",
+    "is_day": 1,
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 2,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for solving disputes in relationships" },
+      { "ur": "خاص طور پر ﺻﻠﺢ کروانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 3,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 4,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for attaining Respect, Rank & Order" },
+      { "ur": "خاص طور پر کسی بھی قسم كا عہده يا عزت پانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 5,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 6,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Conquest & Exploration" },
+      { "ur": "خاص طور پر شكار ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 7,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 8,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 9,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 10,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 11,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love, Counselling & Agreement" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، ﺻﻠﺢ کروانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 12,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Supplication" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، دعاؤں ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 1,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 2,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 3,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Travelling & Cure from Illness" },
+      { "ur": "خاص طور پر سفر کرنے، بيمارى سے شفا ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 4,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 5,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 6,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "very_good",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 7,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 8,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for attaining Respect, Rank & Order" },
+      { "ur": "خاص طور پر کسی بھی قسم كا عہدہ يا عزت پانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 9,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 10,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "very_good",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 11,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "mixed",
+    "text": [
+      { "en": "Especially for all kinds of Amulets" },
+      { "ur": "خاص طور پر ہر قسم كے نقوش ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sat",
+    "hour": 12,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for harming your enemy" },
+      { "ur": "خاص طور پر دشمن کو نقصان پہنچانے کے ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "is_day": 1,
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 2,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 3,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Agreement & Travelling" },
+      { "ur": "خاص طور پر معاہده اور سفر کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 4,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 5,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 6,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "very_good",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 7,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 8,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for attaining Respect, Rank & Order" },
+      { "ur": "خاص طور پر کسی بھی قسم كا عہده يا عزت پانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 9,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 10,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "very_good",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 11,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and Amulets" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت اور نقوش ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 12,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 1,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 2,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Travelling & Cure from Illness" },
+      { "ur": "خاص طور پر سفر کرنے، بيمارى سے شفا ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 3,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and any kind of Agreement" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، کسی بھی قسم كے معاہده ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 4,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially to cause Sickness" },
+      { "ur": "خاص طور پر بيمار کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 5,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to fulfill your needs" },
+      { "ur": "خاص طور پر کوئی بھی حاجت پورى کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 6,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "mixed",
+    "text": [
+      { "en": "Especially for all kinds of Amulets" },
+      { "ur": "خاص طور پر ہر قسم كے نقوش ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 7,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially to silence someone" },
+      { "ur": "خاص طور پر زبان بندی کروانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 8,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and solving disputes in relationships" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، ﺻﻠﺢ کروانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 9,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 10,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 11,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "sun",
+    "hour": 12,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 1,
+    "planet_id": "moon",
+    "rating": "good",
+    "is_day": 1,
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 2,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Travelling, Buying Property or Laying the Foundation" },
+      { "ur": "خاص طور پر سفر کرنے يا جائیداد خریدنے يا مکان ﻛﻰ بنیاد رکھنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 3,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for any kind of Agreement" },
+      { "ur": "خاص طور پر کسی بھی قسم ﻛﮯ معاہده ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 4,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially to cause sickness, to punish or to harm someone" },
+      { "ur": "خاص طور پر بیمار کرنا، سزا دینا يا دشمنی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 5,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to fulfill your needs" },
+      { "ur": "خاص طور پر کوئی بھی حاجت پورى کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 6,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and Amulets" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت اورنقوش ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 7,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially to Silence someone and perform Restriction (Bandish)" },
+      { "ur": "خاص طور پر زبان بندی اور ہر قسم ﻛﻰ بندش ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 8,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and Solving disputes in relationships" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، ﺻﻠﺢ کروانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 9,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 10,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 11,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 12,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 1,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 2,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 3,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and any kind of Agreement" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، کسی بھی قسم كے معاہده ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 4,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for attaining Blessings" },
+      { "ur": "خاص طور پر خير و برﻛت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 5,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 6,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially to cause Sickness" },
+      { "ur": "خاص طور پر بيمار کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 7,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 8,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 9,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 10,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 11,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Travelling & Cure from Illness" },
+      { "ur": "خاص طور پر سفر کرنے، بيمارى سے شفا ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "mon",
+    "hour": 12,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "is_day": 1,
+    "text": [
+      { "en": "Especially for creating enmity & to punish someone" },
+      { "ur": "خاص طور پر بغض ڈالنے، سزا دینے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 2,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 3,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 4,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection, Attaining Blessings and Acquiring Knowledge" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، برکت، تعلیم و ہنر حاصل کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 5,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 6,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially to cause Sickness" },
+      { "ur": "خاص طور پر بيمار کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 7,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 8,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 9,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and for attaining Respect, Rank & Order" },
+      { "ur": "خاص طور پر ہر قسم ﻛﻰ جائز محبت، کوئی بھی عہده يا عزت پاﻧﮯ ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 10,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating Separation" },
+      { "ur": "خاص طور پر جدائی ﻛرواﻧﮯ ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 11,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Agreement & Travelling" },
+      { "ur": "خاص طور پر معاہده اور سفر کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 12,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 1,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 2,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 3,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for Blood Revenge" },
+      { "ur": "خاص طور پر خون کا بدلہ لینے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 4,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "very_good",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 5,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 6,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Travelling" },
+      { "ur": "خاص طور پر سفر کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 7,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 8,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Spiritual Healing" },
+      { "ur": "خاص طور پر علاج و معالجہ ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 9,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 10,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to seek help from someone" },
+      { "ur": "خاص طور پر کسی سے مدد لینے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 11,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to fulfill your needs" },
+      { "ur": "خاص طور پر کوئی بھی حاجت پورى کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "tue",
+    "hour": 12,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 1,
+    "planet_id": "mercury",
+    "rating": "good",
+    "is_day": 1,
+    "text": [
+      { "en": "Especially for Supplication, Love & Affection, knowledge and to Boost memory" },
+      { "ur": "خاص طور پر دعا، حاجت، محبت، علم اور ياداشت ﻛﻰ ترقی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 2,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 3,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for Revenge" },
+      { "ur": "خاص طور پر بدلہ لینے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 4,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "very_good",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 5,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 6,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Travelling" },
+      { "ur": "خاص طور پر سفر کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 7,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 8,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Spiritual Healing & Cure from Illness" },
+      { "ur": "خاص طور پر علاج اور شفا ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 9,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 10,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to seek help from someone" },
+      { "ur": "خاص طور پر کسی سے مدد لینے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 11,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Supplication" },
+      { "ur": "خاص طور پر دعاؤں ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 12,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 1,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Supplication" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، دعاؤں ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 2,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially to cause Sickness" },
+      { "ur": "خاص طور پر بيمار کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 3,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 4,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 5,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Marriage & Love & Affection" },
+      { "ur": "خاص طور پر نکاح اور ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 6,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Travelling" },
+      { "ur": "خاص طور پر سفر کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 7,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 8,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 9,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to seek help from someone" },
+      { "ur": "خاص طور پر کسی سے مدد لینے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 10,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to fulfill your needs" },
+      { "ur": "خاص طور پر کوئی بھی حاجت پورى کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 11,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "wed",
+    "hour": 12,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+
+  {
+    "day_id": "thu",
+    "hour": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "is_day": 1,
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 2,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for harming your enemy" },
+      { "ur": "خاص طور پر دشمن كو نقصان پہنچانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 3,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 4,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 5,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to perform Restriction (Bandish)" },
+      { "ur": "خاص طور پر بندش ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 6,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Travelling" },
+      { "ur": "خاص طور پر سفر کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 7,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 8,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 9,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to seek help from someone" },
+      { "ur": "خاص طور پر کسی سے مدد لینے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 10,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to fulfill your needs" },
+      { "ur": "خاص طور پر کوئی بھی حاجت پورى کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 11,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 12,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 1,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Marriage & any kind of Agreement" },
+      { "ur": "خاص طور پر نکاح، کسی بھی قسم ﻛﮯ معاہده ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 2,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "mixed",
+    "text": [
+      { "en": "Especially for all kinds of Amulets" },
+      { "ur": "خاص طور پر ہر قسم كے نقوش ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 3,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & to make someone poor" },
+      { "ur": "خاص طور پر بغض ڈالنے، کنگال کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 4,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to find a Treasure" },
+      { "ur": "خاص طور پر خزانہ ﻛﮯ حصول ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 5,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 6,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to fulfill your needs" },
+      { "ur": "خاص طور پر کوئی بھی حاجت پورى کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 7,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for attaining Respect, Rank & Order" },
+      { "ur": "خاص طور پر کسی بھی قسم كا عہده يا عزت پانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 8,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 9,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "very_good",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 10,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating Separation" },
+      { "ur": "خاص طور پر جدائی ﻛرواﻧﮯ ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 11,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "thu",
+    "hour": 12,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "is_day": 1,
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 2,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and Amulets" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت اورنقوش ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 3,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 4,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to dig a Well & laying the Foundation" },
+      { "ur": "خاص طور پر کنواں کھدوانے یا مکان کی بنیاد رکھنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 5,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 6,
+    "is_day": 1,
+    "planet_id": "mars",
+    "rating": "good",
+    "text": [
+      { "en": "Especially to fulfill your needs" },
+      { "ur": "خاص طور پر کوئی بھی حاجت پورى کرنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 7,
+    "is_day": 1,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for attaining Respect, Rank & Order" },
+      { "ur": "خاص طور پر کسی بھی قسم كا عہده يا عزت پانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 8,
+    "is_day": 1,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 9,
+    "is_day": 1,
+    "planet_id": "mercury",
+    "rating": "very_good",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 10,
+    "is_day": 1,
+    "planet_id": "moon",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity & separation" },
+      { "ur": "خاص طور پر بغض اور جدائی ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 11,
+    "is_day": 1,
+    "planet_id": "saturn",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 12,
+    "is_day": 1,
+    "planet_id": "jupiter",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection and to become Rich" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، دولت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 1,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 2,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for solving disputes in relationships" },
+      { "ur": "خاص طور پر ﺻﻠﺢ کروانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 3,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for creating enmity" },
+      { "ur": "خاص طور پر بغض ڈالنے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 4,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for attaining Respect, Rank & Order" },
+      { "ur": "خاص طور پر کسی بھی قسم كا عہده يا عزت پانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 5,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 6,
+    "is_day": 0,
+    "planet_id": "saturn",
+    "rating": "mixed",
+    "text": [
+      { "en": "Especially for Conquest & Exploration" },
+      { "ur": "خاص طور پر شکار ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 7,
+    "is_day": 0,
+    "planet_id": "jupiter",
+    "rating": "very_bad",
+    "text": [
+      { "en": "" },
+      { "ur": "" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 8,
+    "is_day": 0,
+    "planet_id": "mars",
+    "rating": "bad",
+    "text": [
+      { "en": "Especially for harming your enemy" },
+      { "ur": "خاص طور پر دشمن کو نقصان پہنچانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 9,
+    "is_day": 0,
+    "planet_id": "sun",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love & Affection" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 10,
+    "is_day": 0,
+    "planet_id": "venus",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Construction works" },
+      { "ur": "خاص طور پر عمارت تعمير ﻛرواﻧﮯ ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 11,
+    "is_day": 0,
+    "planet_id": "mercury",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Love, Counselling & Agreement" },
+      { "ur": "خاص طور پر ہر قسم کی جائز محبت، ﺻﻠﺢ کروانے ﻛﮯ ﻟﮱ" }
+    ]
+  },
+  {
+    "day_id": "fri",
+    "hour": 12,
+    "is_day": 0,
+    "planet_id": "moon",
+    "rating": "good",
+    "text": [
+      { "en": "Especially for Supplication" },
+      { "ur": "خاص طور پر دعاؤں ﻛﮯ ﻟﮱ" }
+    ]
+  }
+]
